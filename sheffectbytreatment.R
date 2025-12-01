@@ -441,7 +441,7 @@ tc
 
 
 
-
+#combining all figures
 library(patchwork)
 
 combined <- tc+ tpoxc + tcmin + bg + tn + pmn+ nag+ 
